@@ -1,4 +1,4 @@
-# Plot #
+## Plot ##
 * Player is a messenger in cyberspace.
 * Agender
 * Delivers chat/text messages between people
@@ -10,7 +10,7 @@
 * Player reads the messages
 * Explores one conversation between two people
 
-Important themes:
+# Important themes #
 * Explores different relationships; player acts as a voyeur to the messages yet can’t do anything to hugely affect the messages or people delivering them
 * Brings a raw and poignant outlook to cyberculture and the evolution of technology
 * Moral dilemmas and the rebellion or submission to authority
