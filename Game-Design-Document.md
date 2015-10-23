@@ -1,3 +1,5 @@
+![](https://drive.google.com/open?id=0B5kvgteT1secQnRUSnA5UEg5NVU)
+
 # Plot #
 * Player is a messenger in cyberspace.
 * Agender
@@ -28,8 +30,8 @@
 * Life and death
 
 ### Inspired games ###
-Digital: a love story
-Papers Please
-Every Day the Same Dream
+* Digital: a love story
+* Papers Please
+* Every Day the Same Dream
 
 # History and Lore #
