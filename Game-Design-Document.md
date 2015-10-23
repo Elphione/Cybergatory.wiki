@@ -1,4 +1,4 @@
-## Plot ##
+# Plot #
 * Player is a messenger in cyberspace.
 * Agender
 * Delivers chat/text messages between people
@@ -10,14 +10,14 @@
 * Player reads the messages
 * Explores one conversation between two people
 
-# Important themes #
+### Important themes ###
 * Explores different relationships; player acts as a voyeur to the messages yet can’t do anything to hugely affect the messages or people delivering them
 * Brings a raw and poignant outlook to cyberculture and the evolution of technology
 * Moral dilemmas and the rebellion or submission to authority
 * Save a relationship and face punishment OR follow orders but destroy relationships
 * Will the player ruin a relationship if they will not have any consequences? Game questions the moral alignment of the player his/herself
 
-Final themes:
+### Final themes ###
 * Surrealism
 * Heaven and Hell
 * Existential Crisis
@@ -27,9 +27,9 @@ Final themes:
 * Love and relationships
 * Life and death
 
-Inspired games
+### Inspired games ###
 Digital: a love story
 Papers Please
 Every Day the Same Dream
 
-History and Lore
+# History and Lore #
