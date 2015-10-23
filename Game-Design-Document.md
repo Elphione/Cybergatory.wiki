@@ -12,17 +12,10 @@
 * Ages and genders are hinted, but ambiguous
 
 ### Endings ###
-*Conversation leads nowhere (sending all messages)
-** Can choose to go to heaven 
-** Can choose to work as a messenger forever
-* Become friends (Discarding the right messages)
-** Go to heaven
-* Hate each other even more (Discarding too many messages, apologies don’t get sent)
-** Get sent to hell
-* Fall in love again (Discarding the right messages)
-** Work as a messenger for eternity and work to bring people who have fallen out of love to love each other again
-** Can choose to go to heaven instead
-
+* Conversation leads nowhere (sending all messages) : Player gets a longer sentence for not following instructions
+* Become friends (Discarding the right messages) : Player goes to heaven
+* Hate each other even more (Discarding too many messages, apologies don’t get sent) : Player gets sent to hell
+* Fall in love again (Discarding certain messages) : Player can choose to work as a messenger for eternity and work to bring people who have fallen out of love to love each other again OR choose to go to heaven instead
 
 ### Important themes ###
 * Explores different relationships; player acts as a voyeur to the messages yet can’t do anything to hugely affect the messages or people delivering them
